@@ -1,4 +1,4 @@
-export type FlagshipProjectName = 'ClarifAI' | 'Devotion' | 'Oasi' | 'Floowsynk'
+export type FlagshipProjectName = 'ClarifAI' | 'Devotion' | 'Oasi' | 'Floowsynk' | 'BrainSprout'
 
 export interface Skill {
   name: string
@@ -29,7 +29,7 @@ export const skillPillars: SkillPillar[] = [
     skills: [
       { name: 'Google ADK', projects: ['Devotion'] },
       { name: 'Ollama (Local LLM)', projects: ['ClarifAI', 'Devotion'] },
-      { name: 'Gemini Flash', projects: ['Devotion'] },
+      { name: 'Gemini Flash', projects: ['Devotion', 'BrainSprout'] },
       { name: 'OpenAI', projects: ['ClarifAI'] },
       { name: 'LangChain', projects: ['Devotion'] },
       { name: 'LlamaIndex', projects: ['Devotion'] },
@@ -51,13 +51,14 @@ export const skillPillars: SkillPillar[] = [
         kbLink: '#knowledge-base/learning-materials/go/concurrency-and-best-practices.md',
         kbLabel: 'Go Concurrency Guide',
       },
+      { name: 'Rust (Axum)', projects: ['BrainSprout'] },
       {
         name: 'C# / .NET',
         projects: ['Floowsynk'],
         kbLink: '#knowledge-base/learning-materials/c-sharp/design-patterns.md',
         kbLabel: 'C# Design Patterns',
       },
-      { name: 'TypeScript', projects: ['ClarifAI', 'Devotion', 'Floowsynk'] },
+      { name: 'TypeScript', projects: ['ClarifAI', 'Devotion', 'Floowsynk', 'BrainSprout'] },
       { name: 'Python', projects: ['ClarifAI', 'Devotion'] },
       {
         name: 'Kafka',
@@ -66,7 +67,7 @@ export const skillPillars: SkillPillar[] = [
         kbLabel: 'Kafka Event Sourcing',
       },
       { name: 'gRPC / Protobuf', projects: ['Floowsynk'] },
-      { name: 'PostgreSQL', projects: ['ClarifAI', 'Devotion', 'Floowsynk'] },
+      { name: 'PostgreSQL', projects: ['ClarifAI', 'Devotion', 'Floowsynk', 'BrainSprout'] },
       { name: 'Redis', projects: ['Devotion', 'Floowsynk'] },
     ],
   },
@@ -81,10 +82,10 @@ export const skillPillars: SkillPillar[] = [
     skills: [
       {
         name: 'Docker',
-        projects: ['ClarifAI', 'Devotion', 'Floowsynk'],
+        projects: ['ClarifAI', 'Devotion', 'Floowsynk', 'BrainSprout'],
       },
       { name: 'Azure Container Apps', projects: ['Floowsynk'] },
-      { name: 'CI/CD Pipelines', projects: ['ClarifAI', 'Devotion', 'Oasi', 'Floowsynk'] },
+      { name: 'CI/CD Pipelines', projects: ['ClarifAI', 'Devotion', 'Oasi', 'Floowsynk', 'BrainSprout'] },
       {
         name: 'NGINX',
         projects: ['ClarifAI', 'Devotion', 'Floowsynk'],
@@ -117,7 +118,7 @@ export const skillPillars: SkillPillar[] = [
     skills: [
       {
         name: 'Vue 3',
-        projects: ['ClarifAI', 'Devotion', 'Oasi', 'Floowsynk'],
+        projects: ['ClarifAI', 'Devotion', 'Oasi', 'Floowsynk', 'BrainSprout'],
         kbLink: '#knowledge-base/vue/best-practice-scalable-folder-structure.md',
         kbLabel: 'Scalable Vue 3 Guide',
       },
@@ -128,7 +129,7 @@ export const skillPillars: SkillPillar[] = [
         kbLabel: 'Scalable React Guide',
       },
       { name: 'Three.js / WebGL', projects: ['Floowsynk'] },
-      { name: 'Tailwind / Modern CSS', projects: ['ClarifAI', 'Devotion', 'Oasi', 'Floowsynk'] },
+      { name: 'Tailwind / Modern CSS', projects: ['ClarifAI', 'Devotion', 'Oasi', 'Floowsynk', 'BrainSprout'] },
       { name: 'Capacitor iOS / Swift', projects: ['ClarifAI'] },
     ],
   },

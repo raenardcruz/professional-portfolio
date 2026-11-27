@@ -1,8 +1,10 @@
+import brainsprout from '../assets/brainsprout.png'
 import clarifai from '../assets/clarifai.png'
 import devotion from '../assets/devotion.png'
 import floowsynk from '../assets/floowsynk.png'
 import oasi from '../assets/oasi.png'
 
+const brainsproutVideo = 'https://r2.raenardcruz.com/Videos/BrainSprout_Product_Demo.mp4'
 const clarifaiVideo = 'https://r2.raenardcruz.com/Videos/Clarifai%20Product%20Demo.mp4'
 const devotionVideo = 'https://r2.raenardcruz.com/Videos/devotion-saas-demo.mp4'
 const oasiVideo = 'https://r2.raenardcruz.com/Videos/oasi-explainer.mp4'
@@ -189,5 +191,46 @@ export const projects: Project[] = [
     accentHex: '#6366f1',
     secondaryHex: '#22d3ee',
     link: 'https://floowsynk.raenardcruz.com',
+  },
+  {
+    id: 5,
+    slug: 'brainsprout',
+    title: 'BrainSprout',
+    subtitle: 'Gamified AI Learning & A2UI Tutor Platform',
+    category: 'AI & EdTech SaaS',
+    filterCategory: 'AI & LLMs',
+    description:
+      'Turns any topic or uploaded source document (PDF, Markdown, Code, CSV, Images) into a gamified, retention-first learning path with instant Unit 1 generation and an interactive Ask Sprout A2UI tutor. Features memory hooks, 5 activity types, spaced-repetition mistake reviews, and topic sharing.',
+    architectureSummary:
+      'Full-stack Rust (Axum + SQLx) and Vue 3 (TypeScript + Pinia) architecture with PostgreSQL persistence, background unit generation streaming, AES-256-GCM encrypted Gemini API key vault, A2UI generative tutor components, and local or Cloudflare R2 image storage.',
+    image: brainsprout,
+    video: brainsproutVideo,
+    videoLabel: 'Product Walkthrough (1:55)',
+    technologies: [
+      'Rust (Axum)',
+      'Vue 3',
+      'TypeScript',
+      'PostgreSQL',
+      'SQLx',
+      'Gemini AI',
+      'A2UI',
+      'Pinia',
+      'Tailwind CSS',
+      'Docker',
+      'Cloudflare R2',
+    ],
+    metrics: [
+      { label: 'Backend Engine', value: 'Rust + Axum' },
+      { label: 'AI Tutor UI', value: 'Live A2UI' },
+      { label: 'Retention Loop', value: 'Spaced Review' },
+    ],
+    highlights: [
+      'Document-grounded course generation (PDF, Markdown, Code, CSV, Images) with instant Unit 1 and background unit streaming',
+      'Ask Sprout A2UI tutor rendering interactive flashcards, side-by-side comparisons, and quizzes inline',
+      'Spaced-repetition mistake reviews, procedural game audio, AES-256-GCM API key vault, and multi-user topic sharing',
+    ],
+    accentHex: '#10b981',
+    secondaryHex: '#22d3ee',
+    link: 'https://brainsprout.raenardcruz.com',
   },
 ]

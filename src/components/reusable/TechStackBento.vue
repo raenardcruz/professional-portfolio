@@ -142,6 +142,7 @@ const flagshipLinks: Array<{ name: FlagshipProjectName; url: string }> = [
   { name: 'Devotion', url: 'https://devotion.raenardcruz.com/#/' },
   { name: 'Oasi', url: 'https://oasi.raenardcruz.com/#/' },
   { name: 'Floowsynk', url: 'https://floowsynk.raenardcruz.com' },
+  { name: 'BrainSprout', url: 'https://brainsprout.raenardcruz.com' },
 ]
 
 const toggleSkill = (skill: Skill) => {
